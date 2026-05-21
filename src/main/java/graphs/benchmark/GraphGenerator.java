@@ -25,7 +25,7 @@ public class GraphGenerator {
         }
 
         // a set to store added edges to avoid duplicates
-        Set<Edge> addedEdges = new HashSet<>();
+        Set<String> addedEdges = new HashSet<>();
         int edgeCount = 0;
 
         // looping until we have the desired number of edges
