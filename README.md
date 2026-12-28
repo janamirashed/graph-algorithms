@@ -2,11 +2,19 @@
 
 # Graph Algorithms Benchmark
 
-**Java implementations of Prim's, Kruskal's, Dijkstra's, and DAG shortest path — benchmarked across sparse, dense, complete, and DAG topologies with Matplotlib plots.**
+**Java implementations of Prim's, Kruskal's, Dijkstra's, and DAG shortest path, benchmarked across sparse, dense, complete, and DAG topologies with Matplotlib plots.**
 
-![Java](https://img.shields.io/badge/Java-ED8B00?style=for-the-badge&logo=openjdk&logoColor=white)
-![Python](https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white)
-![Maven](https://img.shields.io/badge/Maven-C71A36?style=for-the-badge&logo=apachemaven&logoColor=white)
+[![Java](https://img.shields.io/badge/Java-ED8B00?style=flat-square&logo=openjdk&logoColor=white)](https://www.java.com/)
+[![Python](https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white)](https://www.python.org/)
+[![Maven](https://img.shields.io/badge/Maven-C71A36?style=flat-square&logo=apachemaven&logoColor=white)](https://maven.apache.org/)
+
+<sub>
+<a href="#overview">Overview</a> &nbsp;·&nbsp;
+<a href="#algorithms">Algorithms</a> &nbsp;·&nbsp;
+<a href="#benchmark-results">Benchmark Results</a> &nbsp;·&nbsp;
+<a href="#graph-distributions">Graph Distributions</a> &nbsp;·&nbsp;
+<a href="#running-locally">Run Locally</a>
+</sub>
 
 </div>
 
@@ -21,7 +29,7 @@ Four graph algorithms benchmarked across four graph distributions (V = 5,000) wi
 ## Algorithms
 
 | Algorithm | Type | Complexity |
-|-----------|------|------------|
+| :--- | :--- | :--- |
 | Prim's MST | Min-heap | O(E log V) |
 | Kruskal's MST | Union-Find | O(E log E) |
 | Dijkstra's SSSP | Min-heap | O(E log V) |
@@ -35,7 +43,7 @@ Four graph algorithms benchmarked across four graph distributions (V = 5,000) wi
 
 ![Prim vs Kruskal](results/plots/prim_vs_kruskal.png)
 
-Prim's outperforms Kruskal's across all densities. On the complete graph (~12.5M edges), Prim's is ~9x faster — Kruskal's bottleneck is sorting all edges upfront.
+Prim's outperforms Kruskal's across all densities. On the complete graph (~12.5M edges), Prim's is ~9x faster; Kruskal's bottleneck is sorting all edges upfront.
 
 ### Dijkstra's Shortest Path
 
@@ -47,14 +55,14 @@ Execution time scales with edge count. Sparse and DAG graphs (~25K edges) run un
 
 ![Dijkstra vs DAG](results/plots/dijkstra_vs_dag.png)
 
-Dijkstra runs faster in practice (0.52ms vs 2.74ms) despite DAG SP having better theoretical complexity — recursive topological sort overhead and JVM warm-up explain the gap at this input size.
+Dijkstra runs faster in practice (0.52ms vs 2.74ms) despite DAG SP having better theoretical complexity; recursive topological sort overhead and JVM warm-up explain the gap at this input size.
 
 ---
 
 ## Graph Distributions
 
 | Distribution | Type | Edges |
-|-------------|------|-------|
+| :--- | :--- | :--- |
 | Sparse | Undirected | E = 5V = 25,000 |
 | Dense | Undirected | E = 25% of max ≈ 3,123,750 |
 | Complete | Undirected | E = V(V−1)/2 = 12,497,500 |
@@ -78,6 +86,11 @@ python3 generate_plots.py
 
 ---
 
-## Author
-
-Jana Rashed — [GitHub](https://github.com/janamirashed) · [LinkedIn](https://www.linkedin.com/in/jana-rashed/) · [Portfolio](https://janamirashed.github.io/my-portfolio/)
+<div align="center">
+<sub>
+<strong>Jana Rashed</strong> &nbsp;·&nbsp;
+<a href="https://github.com/janamirashed">GitHub</a> &nbsp;·&nbsp;
+<a href="https://www.linkedin.com/in/jana-rashed/">LinkedIn</a> &nbsp;·&nbsp;
+<a href="https://janamirashed.github.io/my-portfolio/">Portfolio</a>
+</sub>
+</div>
