@@ -9,6 +9,7 @@
 [![Python](https://img.shields.io/badge/Python-3-3776AB?style=flat-square&logo=python&logoColor=white)](https://www.python.org/)
 
 <sub>
+<a href="#demo"><b>Demo</b></a> &nbsp;·&nbsp;
 <a href="#overview">Overview</a> &nbsp;·&nbsp;
 <a href="#algorithms">Algorithms</a> &nbsp;·&nbsp;
 <a href="#benchmark-results">Benchmark Results</a> &nbsp;·&nbsp;
@@ -26,6 +27,16 @@ Java implementations of Prim's, Kruskal's, Dijkstra's, and DAG shortest path, be
 ## Overview
 
 Four graph algorithms benchmarked across four graph distributions (`V = 5,000`) with 5 runs per configuration. Results are exported to CSV and visualized as Matplotlib plots showing mean, median, and standard deviation. A fixed seed (`42`) ensures reproducibility.
+
+## Demo
+
+<p align="center">
+  <img src="docs/demo.gif" alt="Graph Algorithms Benchmark demo" width="100%">
+</p>
+
+<p align="center">
+  <sub>Full-resolution 1080p video: <a href="docs/demo.mp4">docs/demo.mp4</a></sub>
+</p>
 
 ## Algorithms
 
@@ -73,6 +84,9 @@ Dijkstra runs faster in practice (0.52ms vs 2.74ms) despite DAG SP having better
 ```text
 graph-algorithms/
 ├── .github/workflows/ci.yml
+├── docs/
+│   ├── demo.gif
+│   └── demo.mp4
 ├── pom.xml
 ├── generate_plots.py
 ├── results/
